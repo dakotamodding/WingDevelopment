@@ -2,8 +2,6 @@
 
 ![Wing Development promotional artwork showing Flight Wings, Mechanical Wings, Powered Wings and Vector Wings](https://djcportfoliostorage.blob.core.windows.net/moddingmedia/WingDevelopment-Promo-v2.png)
 
-*Promotional artwork; not an in-game screenshot.*
-
 C++ source for Wing Development, a Satisfactory equipment mod with Flight Wings,
 Mechanical Wings, Powered Wings and Vector Wings. This snapshot corresponds to
 version **1.0.36**.
