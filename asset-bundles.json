@@ -12,7 +12,8 @@
       "bytes": 38791180,
       "files": 127,
       "uncompressed_bytes": 66333033,
-      "extract_to": "plugin root"
+      "extract_to": "plugin root",
+      "download_url": "https://github.com/dakotamodding/WingDevelopment/releases/download/v1.0.36/WingDevelopment-RequiredAssets-1.0.36.zip"
     },
     {
       "kind": "EditableArt",
@@ -22,7 +23,8 @@
       "bytes": 38920817,
       "files": 61,
       "uncompressed_bytes": 73872960,
-      "extract_to": "plugin root"
+      "extract_to": "plugin root",
+      "download_url": "https://github.com/dakotamodding/WingDevelopment/releases/download/v1.0.36/WingDevelopment-EditableArt-1.0.36.zip"
     }
   ],
   "bundle_revision": 3,
@@ -42,6 +44,5 @@
     "archive_verification_passed": true,
     "gameplay_tested_in_this_validation": false
   },
-  "repository": "https://github.com/dakotamodding/WingDevelopment",
-  "repository_visibility": "private"
+  "repository": "https://github.com/dakotamodding/WingDevelopment"
 }

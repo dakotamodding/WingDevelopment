@@ -1,5 +1,9 @@
 # Wing Development
 
+![Wing Development promotional artwork showing Flight Wings, Mechanical Wings, Powered Wings and Vector Wings](https://djcportfoliostorage.blob.core.windows.net/moddingmedia/WingDevelopment-Promo-v2.png)
+
+*Promotional artwork; not an in-game screenshot.*
+
 C++ source for Wing Development, a Satisfactory equipment mod with Flight Wings,
 Mechanical Wings, Powered Wings and Vector Wings. This snapshot corresponds to
 version **1.0.36**.
@@ -27,8 +31,12 @@ Wwise banks and other binary assets are not included. Matching assets are suppli
   original/selected recordings and artwork.
 
 Download both bundles and `SHA256SUMS.txt` from the [v1.0.36 source release](https://github.com/dakotamodding/WingDevelopment/releases/tag/v1.0.36).
-The repository and its release attachments are currently **private**; access requires
-authorized GitHub authentication. Local copies stay in the ignored `dist` directory.
+
+- [Required assets](https://github.com/dakotamodding/WingDevelopment/releases/download/v1.0.36/WingDevelopment-RequiredAssets-1.0.36.zip)
+- [Editable art and Blender projects](https://github.com/dakotamodding/WingDevelopment/releases/download/v1.0.36/WingDevelopment-EditableArt-1.0.36.zip)
+- [SHA-256 checksums](https://github.com/dakotamodding/WingDevelopment/releases/download/v1.0.36/SHA256SUMS.txt)
+
+Local copies stay in the ignored `dist` directory.
 See [BUILDING.md](BUILDING.md) for setup and
 [ASSET_NOTICE.md](ASSET_NOTICE.md) for omissions and licensing status.
 [asset-bundles.json](asset-bundles.json) pins the matching attachment hashes.

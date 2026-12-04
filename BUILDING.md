@@ -1,9 +1,8 @@
 # Source and asset setup
 
 This code snapshot and its release asset bundles match version **1.0.36**.
-The [repository](https://github.com/dakotamodding/WingDevelopment) and
-[v1.0.36 release](https://github.com/dakotamodding/WingDevelopment/releases/tag/v1.0.36)
-are currently private. Downloads require an authorized GitHub account.
+Matching downloads are attached to the
+[v1.0.36 release](https://github.com/dakotamodding/WingDevelopment/releases/tag/v1.0.36).
 
 ## Layout
 
@@ -16,7 +15,13 @@ Keep the plugin folder and native module name unchanged. For the matching tag,
 download the explicitly named **RequiredAssets** attachment, not GitHub's automatic
 source-code ZIP. The automatic ZIP contains the Git-tracked files only.
 
-Download the attachments using an authenticated GitHub CLI session:
+Download the attachments directly:
+
+- [Required assets](https://github.com/dakotamodding/WingDevelopment/releases/download/v1.0.36/WingDevelopment-RequiredAssets-1.0.36.zip)
+- [Editable art and Blender projects](https://github.com/dakotamodding/WingDevelopment/releases/download/v1.0.36/WingDevelopment-EditableArt-1.0.36.zip)
+- [SHA-256 checksums](https://github.com/dakotamodding/WingDevelopment/releases/download/v1.0.36/SHA256SUMS.txt)
+
+Save them under `dist` in the plugin folder. Alternatively, use GitHub CLI:
 
 ```powershell
 gh release download v1.0.36 --repo dakotamodding/WingDevelopment --dir ./dist --pattern 'WingDevelopment-RequiredAssets-1.0.36.zip' --pattern 'SHA256SUMS.txt'
