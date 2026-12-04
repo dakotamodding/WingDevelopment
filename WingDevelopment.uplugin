@@ -1,0 +1,39 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.0.36",
+  "SemVersion": "1.0.36",
+  "GameVersion": ">=520140",
+  "FriendlyName": "Wing Development",
+  "Description": "Research and craft Flight Wings, Mechanical Wings, Powered Wings and Vector Wings for momentum flight, fuel-assisted boost and hovering.",
+  "Category": "Modding",
+  "CreatedBy": "Dakota",
+  "CanContainContent": true,
+  "IsBetaVersion": false,
+  "Installed": false,
+  "BuiltInInitialFeatureState": "Active",
+  "Modules": [
+    {
+      "Name": "WingDevelopment",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ],
+  "Plugins": [
+    {
+      "Name": "Wwise",
+      "Enabled": true,
+      "BasePlugin": true
+    },
+    {
+      "Name": "SML",
+      "Enabled": true,
+      "SemVersion": "^3.12.1"
+    },
+    {
+      "Name": "EnhancedInput",
+      "Enabled": true,
+      "BasePlugin": true
+    }
+  ]
+}

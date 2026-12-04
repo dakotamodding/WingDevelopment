@@ -1,0 +1,47 @@
+{
+  "version": "1.0.36",
+  "published": true,
+  "download_base_url": "https://github.com/dakotamodding/WingDevelopment/releases/download/v1.0.36",
+  "asset_license": "MIT for original Wing Development code, documentation and assets; third-party notices apply.",
+  "bundles": [
+    {
+      "kind": "RequiredAssets",
+      "file": "WingDevelopment-RequiredAssets-1.0.36.zip",
+      "manifest": "__bundle__/RequiredAssets-1.0.36.json",
+      "sha256": "67619094dbfd7dbb7c6f2dc8eddde73af41809f8c49608d08b9d4cecc311d99a",
+      "bytes": 38791180,
+      "files": 127,
+      "uncompressed_bytes": 66333033,
+      "extract_to": "plugin root"
+    },
+    {
+      "kind": "EditableArt",
+      "file": "WingDevelopment-EditableArt-1.0.36.zip",
+      "manifest": "__bundle__/EditableArt-1.0.36.json",
+      "sha256": "52b9de0c1570b2133b4f7f459c43db1c95e9c4e06c3aac89e9ebdbeb9c201dc1",
+      "bytes": 38920817,
+      "files": 61,
+      "uncompressed_bytes": 73872960,
+      "extract_to": "plugin root"
+    }
+  ],
+  "bundle_revision": 3,
+  "validation": {
+    "date": "2026-12-04",
+    "starter_commit": "0170e5feece4bebcb4baa2ec4806587300160285",
+    "required_assets_only": true,
+    "editor_build_passed": true,
+    "fresh_asset_check_passed": true,
+    "shipping_build_and_cook_passed": true,
+    "targets": [
+      "Windows Steam",
+      "Windows Epic",
+      "WindowsServer",
+      "LinuxServer"
+    ],
+    "archive_verification_passed": true,
+    "gameplay_tested_in_this_validation": false
+  },
+  "repository": "https://github.com/dakotamodding/WingDevelopment",
+  "repository_visibility": "private"
+}

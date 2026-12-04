@@ -1,0 +1,32 @@
+# Unreal build products and local workspace files
+/Binaries/
+/Intermediate/
+/Saved/
+/DerivedDataCache/
+/.vs/
+*.sln
+*.suo
+*.user
+*.VC.db
+
+# Assets are distributed separately from this code repository.
+/Content/
+/SourceArt/
+/Resources/
+/Audio/
+/__bundle__/
+/Scripts/
+/Release/
+/Backups/
+/Notes/
+AGENTS.md
+SKILL.md
+**/__pycache__/
+*.pyc
+
+# Local secrets and configuration
+.env
+.env.*
+
+# GitHub Release source-asset attachments (never committed)
+/dist/
